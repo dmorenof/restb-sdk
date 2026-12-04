@@ -62,7 +62,7 @@ The same example is in [examples/quickstart.php](examples/quickstart.php). Every
 ## Handling errors
 
 ```php
-use Dmorenof\SdkRuntime\ApiException;
+use SDKGenerator\Runtime\ApiException;
 
 try {
     // ... any call from the quick start

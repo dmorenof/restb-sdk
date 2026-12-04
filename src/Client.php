@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace RestbSDK;
 
-class Client extends \Dmorenof\SdkRuntime\ApiClient
+class Client extends \SDKGenerator\Runtime\ApiClient
 {
     protected const array SECURITY_SCHEMES = [];
     protected const array SERVERS = [

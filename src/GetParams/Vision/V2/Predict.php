@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace RestbSDK\GetParams\Vision\V2;
 
-final class Predict extends \Dmorenof\SdkRuntime\DTO
+final class Predict extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'client_key',

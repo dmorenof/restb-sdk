@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace RestbSDK\PostParams\Vision\V2;
 
-final class Multipredict extends \Dmorenof\SdkRuntime\DTO
+final class Multipredict extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'client_key',
